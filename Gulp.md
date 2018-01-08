@@ -1,5 +1,3 @@
-[ToDo]
-
 Gulp is just a task manager. It makes automatic work, such as bundle all the js files, minify the code, prepare the tests or watch changes, easy. That's why it has its own post on this wiki. 
 
 # Tasks
