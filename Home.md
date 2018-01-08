@@ -6,3 +6,7 @@ On the right side, there is a menu with all pages, so maybe that helps. In every
 add a link to the resource docs, as Wikipedia does.
 
 For all the rest, surf the docs! If you can't find something, don't hesitate to open an issue with whatever you're looking for. Extra points if you mark it as "question" using tags ;)
+
+
+***
+> **Note:** Pages starting with [ ] are not yet done. We know we need it, but we have not found a moment to write the content.
