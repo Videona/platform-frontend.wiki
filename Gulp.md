@@ -58,15 +58,26 @@ Actually, every HTML file, excepting the ones located in `/node_modules`, `/dist
 On debug, you'll see a task called 'Move HTML'. This is.
 
 ### tests
-ToDo;
+Join all tests, and put it into `/dist/js/test.js`. It matches the following files:
+```javascript
+[
+	'./test-globals.js', 
+	'./**/**.spec.js',
+	'!./node_modules/**',
+	'!./dist/**'
+]
+```
+On debug, you'll see a task called 'Join tests'. This is.
 
 ### serve
-ToDo;
+It creates a server in port 8080 to serve the files. If you have another server installed, and you want to run the code there, you won't need this task. It self-refreshes the page when related file changes are detected. This will take you off the busy thing of refresh the page every new change.
 
 ### build
-_Bulk tasks_
+_[Bulk task]_
+
 It just execute [js](#js), [html](#html) and [tests](#tests) in parallel. Is also the main task to execute (if you call `gulp` with no arguments).
 
 ### watch
-_Bulk tasks_
+_[Bulk task]_
+
 Watch every task related files for changes, and execute the file related tasks on change ([js](#js), [html](#html) or [tests](#tests)).
