@@ -1,0 +1,1 @@
+Didn't find what you were looking for? [**Open an issue**](https://github.com/Videona/platform-frontend/issues/new) with **[question]** tag and ask us! We'll answer and add it here as soon as possible!
