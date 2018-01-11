@@ -1,3 +1,15 @@
+> ToDo: Shall explain every single folder and why is this structured on this way.
+
+# Index
+ - [Folder structure](#folder-structure)
+ - [JS](#js)
+ - [Components](#components)
+ - [Pages](#pages)
+ - [Services](#services)
+ - [CSS](#css)
+ - [Dist](#dist)
+
+# Folder structure
 El codigo, pese a ser Angular 1.x se estructurará desde el minuto uno en componentes. Estos componentes podrán ser directivas (componentes atómicos o moleculares) o páginas. También habrá una carpeta con servicios comunes a toda la aplicación. Esto es:
 ```
 /js
@@ -46,5 +58,30 @@ El codigo, pese a ser Angular 1.x se estructurará desde el minuto uno en compon
 - index.html
 - ...
 ```
+[^ back to the top](#index)
 
-Shall explain every single folder and why is this structured on this way. Also, what folders are always there, and what will be created with [gulp](https://github.com/Videona/platform-frontend/wiki/gulp).
+# JS
+> ToDo
+[^ back to the top](#index)
+
+# Components
+> ToDo: Link the "components page" here.
+[^ back to the top](#index)
+
+# Pages
+> ToDo
+[^ back to the top](#index)
+
+# Services
+> ToDo
+[^ back to the top](#index)
+
+# CSS
+> ToDo:
+> This folder will be created with [gulp](https://github.com/Videona/platform-frontend/wiki/gulp).
+[^ back to the top](#index)
+
+# Dist
+> ToDo:
+> This folder will be created with [gulp](https://github.com/Videona/platform-frontend/wiki/gulp).
+[^ back to the top](#index)
