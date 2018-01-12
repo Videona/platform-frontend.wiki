@@ -8,7 +8,7 @@
  - [Dist](#dist)
 
 # Folder structure
-El codigo, pese a ser Angular 1.x se estructurará desde el minuto uno en componentes. Estos componentes podrán ser directivas (componentes atómicos o moleculares) o páginas. También habrá una carpeta con servicios comunes a toda la aplicación. Esto es:
+The code, even being an Angular 1.x app, will be structured from the very beginning in components. These components might be components (directives) or pages. Also, there will be a "services" folder, with factories and services shared with every page and component throught all the aplication.
 ```
 /js
 /css
@@ -67,7 +67,7 @@ Basic app info (modules, router, language configuration...) will be in app.js, i
 [^ back to the top](#index)
 
 # Components
-> For inner components structure, please, refer to [Component Structure page](https://github.com/Videona/platform-frontend/wiki/%5B-%5D-Component-structure) in this wiki.
+> For inner components structure, please, refer to [Component Structure page](https://github.com/Videona/platform-frontend/wiki/Component-structure) in this wiki.
 
 Here will go every component of the app. Each component will have its own folder, with every file it needs. Here you might find atoms and molecule components. 
 
