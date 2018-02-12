@@ -15,3 +15,8 @@ BACKEND_API_URL=http://localhost:3000
 ```
 
 Soon we'll add more info about how to deploy it. For now, this is the basic data you need in combination with some google searches.
+
+```
+docker build . -t frontend
+docker run -d -t -e NODE_ENV='development' -e FRONTEND_PORT='8080' -e FRONTEND_HOST='127.0.0.1' -e BACKEND_API_URL='http://localhost:3000' frontend
+```
