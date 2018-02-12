@@ -8,27 +8,29 @@ We're defining some colors, who will be accessible to all the app. This will ens
  - `mainColor`: The brand main color (blue for facebook or twitter, red for youtube...) _(default: #f14b51)_
  - `mainColorLight`: A lighter version of the main color _(default: #F23260)_
  - `mainColorDark`: A darker version of the main color _(default: #??????)_
+ - `mainColorDisabled`: A disabled version of the main color _(default: #fac5c7)_
 
 ### Secondary Color
  - `secondaryColor`: Sometimes, your brand might have another important color, for things such as buttons, borders...
  - `secondaryColorLight`: A lighter version of the secondary color
  - `secondaryColorDark`: A darker version of the secondary color
+ - `secondaryColorDisabled`: A disabled version of the secondary color
 
 ### Background Color
- - `background`: The main background color _(default: #??????)_
- - `backgroundLight`: A lighter version of the background color _(default: #??????)_
- - `backgroundDark`: A darker version of the background color _(default: #??????)_
+ - `background`: The main background color _(default: #f3f3f3)_
+ - `backgroundLight`: A lighter version of the background color _(default: #ffffff)_
+ - `backgroundDark`: A darker version of the background color _(default: #cecece)_
 
 ### Text Color
- - `text`: The site text color _(default: #??????)_
+ - `text`: The site text color _(default: #626262)_
  - `textLight`: A lighter version of the text color _(default: #5A6978)_
- - `textDark`: A darker version of the text color _(default: #??????)_
+ - `textDark`: A darker version of the text color _(default: #2b2b2b)_
 
 ### Status Colors
- - `success`: A success color (usually will be some green)
- - `error`: An error color (usually will be some red)
- - `info`: An information color (usually will be some blue or grey)
- - `warning`: A warning color (usually will be some yellow)
+ - `success`: A success color (usually will be some green) _(default: #??????)_
+ - `error`: An error color (usually will be some red) _(default: #??????)_
+ - `info`: An information color (usually will be some blue or grey) _(default: #??????)_
+ - `warning`: A warning color (usually will be some yellow) _(default: #??????)_
 
 ## Sizes
 
